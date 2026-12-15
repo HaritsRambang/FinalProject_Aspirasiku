@@ -1,0 +1,46 @@
+/* Village reporting: readable text, clear map controls, restrained green identity. */
+.follow-up-card dl{margin:16px 0 0;color:#405b49;overflow-wrap:anywhere}
+.follow-up-card dt{font-size:12px;color:#53645a}
+.follow-up-card dd{font-size:14px;margin:3px 0 14px}
+.follow-up-action{white-space:pre-wrap}
+.follow-up-card>p{color:#405b49}
+.follow-up-card summary{min-height:44px;padding:10px 0}
+.follow-up-fields{margin-top:16px}
+.evidence-photo{margin:20px 0 0;background:#f5f8f3;border:1px solid #c9d6cb;border-radius:10px;overflow:hidden}
+.evidence-photo>a{display:block;min-height:44px}
+.evidence-photo img{display:block;width:100%;height:auto;aspect-ratio:1000/660;object-fit:contain;background:#eaf0e7}
+.evidence-photo figcaption,.evidence-photo>p{padding:12px;font-size:12px;line-height:1.6;color:#405b49;overflow-wrap:anywhere}
+.evidence-photo>a:hover{outline:2px solid #175b40;outline-offset:-2px}
+.evidence-photo>a:active{opacity:.85}
+:root{--muted:#53645a}
+a[href],button,summary,select,label[for],input[type=checkbox],input[type=radio]{cursor:pointer}
+button:disabled,input:disabled{cursor:not-allowed;opacity:.65}
+.button,.icon-button,.main-nav a,.main-nav button{min-height:44px}
+.icon-button{min-width:44px}
+.button:active{transform:translateY(1px)}
+.button:hover,a.text-link:hover{text-decoration:underline}
+.muted,.page-heading p,.card-description,.eyebrow,.workspace-label,.nav-group-label,.user-info small,.main-nav a,.main-nav button,.subtle-label,.recent-info small,.recent-status>small,.ticket,.page-footer,.dashboard-bottom,.resolution-note,.auth-form-wrap>.muted,.back-home,.auth-footer,label>small,.form-aside p,.form-aside ol{color:#53645a}
+.badge{font-size:11px;color:#345c43;background:#edf4ed;border-color:#a8bdad}
+.stat-caption{color:#4d6a55}.featured .stat-caption{color:#e1efb6}
+.location-picker{margin:24px 0;padding-top:20px;border-top:1px solid #d4dfd5}
+.location-picker h2{font-size:19px;margin-bottom:10px}
+.location-picker p,.location-picker small{font-size:12px;color:#405b49;line-height:1.7;margin:10px 0}
+.location-picker small a{text-decoration:underline}
+.map-actions{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}
+.report-map{height:340px;width:100%;border:1px solid #a6b9aa;border-radius:10px;z-index:0;background:#eaf0e7}
+.report-pin span{display:block;width:26px;height:26px;background:#14573f;border:3px solid white;border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 2px 5px #263e4255}
+.leaflet-control-zoom a{min-width:44px;min-height:44px;line-height:44px!important}
+.leaflet-container a{color:#164d36}.leaflet-control-attribution{color:#263e30}
+.location-picker .form-row{margin-top:18px}
+.upload-zone{color:#405b49}.upload-zone span,.upload-zone small{color:#53645a}
+.upload-zone input{min-height:44px}
+.upload-zone span,.upload-zone small,.upload-zone input{font-size:12px}
+input::placeholder,textarea::placeholder{color:#59695e;opacity:1}
+.form-end>span,.privacy-note p,.help-card p,.auth-switch,.demo-box small{color:#53645a}
+.help-card h2:not(:first-child){margin-top:28px}
+.form-layout{grid-template-columns:minmax(0,1fr) 245px}
+.pacet-brief{background:#e6eee4;border-left:4px solid #175b40;padding:25px;align-self:start}
+.pacet-brief h2{font-size:24px;line-height:1.4}.pacet-brief p{margin-top:15px;color:#405b49}
+.pacet-brief ul{padding-left:20px;line-height:2;color:#405b49}
+@media(max-width:900px){.form-layout{grid-template-columns:1fr}}
+@media(max-width:640px){.report-map{height:300px}.map-actions .button{width:100%}.location-picker .form-row{grid-template-columns:1fr}.landing-hero{grid-template-columns:1fr}.sidebar .main-nav a,.sidebar .main-nav button{min-height:44px}}

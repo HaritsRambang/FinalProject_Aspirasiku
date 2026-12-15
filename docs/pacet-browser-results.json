@@ -1,0 +1,36 @@
+{
+  "checks": [
+    {
+      "name": "01-landing",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "name": "pacet-form-desktop",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "name": "pacet-form-mobile",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "name": "pacet-help-mobile",
+      "width": 360,
+      "overflow": false
+    }
+  ],
+  "browserErrors": [],
+  "flows": [
+    "login pelapor",
+    "map initializes without selected coordinates",
+    "choose center creates marker and coordinates",
+    "manual coordinate change",
+    "zoom in/out",
+    "geolocation denied shows fallback",
+    "required image/form validation",
+    "mobile menu open/close",
+    "help navigation"
+  ]
+}

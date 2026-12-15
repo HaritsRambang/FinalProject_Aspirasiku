@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1280" viewBox="0 0 1800 1280" role="img" aria-labelledby="title desc">
+<title id="title">Use case diagram Aspirasiku</title>
+<desc id="desc">Diagram aktor guest, pelapor, dan admin beserta fitur aplikasi Aspirasiku Desa Pacet.</desc>
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#75847b"/></marker>
+  <style>
+    text{font-family:Inter,Segoe UI,Arial,sans-serif;fill:#173c2c}
+    .title{font-size:34px;font-weight:700}
+    .subtitle{font-size:18px;fill:#52675b}
+    .system{fill:#f6faf7;stroke:#207b54;stroke-width:3}
+    .boundary{font-size:24px;font-weight:700;fill:#175b40}
+    .actor{stroke:#173c2c;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .actor-label{font-size:20px;font-weight:600;text-anchor:middle}
+    .assoc{stroke:#819187;stroke-width:2.2;fill:none}
+    .uc{fill:#fff;stroke:#207b54;stroke-width:2.5}
+    .uc-text{font-size:18px;font-weight:600;text-anchor:middle}
+    .note{font-size:16px;fill:#53685b}
+  </style>
+</defs>
+<rect width="1800" height="1280" fill="#fff"/>
+<text x="70" y="58" class="title">Use Case Diagram — Aspirasiku</text>
+<text x="70" y="88" class="subtitle">Aktor dan fungsi sesuai implementasi aplikasi Desa Pacet</text>
+<rect x="260" y="115" width="1310" height="1080" rx="26" class="system"/>
+<text x="915" y="158" class="boundary" text-anchor="middle">Sistem Aspirasiku</text>
+
+<!-- Actor associations -->
+<g class="assoc">
+  <path d="M190 270L590 250"/>
+  <path d="M190 625L590 250"/>
+  <path d="M190 625L590 450"/>
+  <path d="M190 625L590 635"/>
+  <path d="M190 625L590 820"/>
+  <path d="M190 625L590 1005"/>
+  <path d="M1690 930L1540 355"/>
+  <path d="M1690 930L1540 545"/>
+  <path d="M1690 930L1540 735"/>
+  <path d="M1690 930L1540 925"/>
+  <path d="M1690 930L1540 1110"/>
+  <path d="M1690 930H1650V250H1010"/>
+  <path d="M1690 930H1650V1005H1010"/>
+</g>
+
+<!-- Actors -->
+<g class="actor">
+  <circle cx="130" cy="210" r="22"/><path d="M130 232V300M92 256H168M130 300L98 342M130 300L162 342"/>
+  <circle cx="130" cy="535" r="22"/><path d="M130 557V625M92 581H168M130 625L98 667M130 625L162 667"/>
+  <circle cx="1690" cy="840" r="22"/><path d="M1690 862V930M1652 886H1728M1690 930L1658 972M1690 930L1722 972"/>
+</g>
+<text x="130" y="370" class="actor-label">Guest</text>
+<text x="130" y="695" class="actor-label">Pelapor</text>
+<text x="1690" y="1000" class="actor-label">Admin</text>
+
+<!-- Use cases -->
+<g>
+  <ellipse cx="800" cy="250" rx="210" ry="62" class="uc"/>
+  <text x="800" y="244" class="uc-text"><tspan x="800">Landing dan masuk semua peran;</tspan><tspan x="800" dy="25">guest dapat registrasi</tspan></text>
+
+  <ellipse cx="800" cy="450" rx="210" ry="62" class="uc"/>
+  <text x="800" y="444" class="uc-text"><tspan x="800">Mengirim laporan dengan</tspan><tspan x="800" dy="25">foto dan koordinat</tspan></text>
+
+  <ellipse cx="800" cy="635" rx="210" ry="62" class="uc"/>
+  <text x="800" y="629" class="uc-text"><tspan x="800">Melihat, mengedit atau</tspan><tspan x="800" dy="25">membatalkan laporan sendiri*</tspan></text>
+
+  <ellipse cx="800" cy="820" rx="210" ry="62" class="uc"/>
+  <text x="800" y="814" class="uc-text"><tspan x="800">Melacak status, riwayat</tspan><tspan x="800" dy="25">dan tanggapan</tspan></text>
+
+  <ellipse cx="800" cy="1005" rx="210" ry="62" class="uc"/>
+  <text x="800" y="999" class="uc-text"><tspan x="800">Mengubah profil dan</tspan><tspan x="800" dy="25">mengakses bantuan</tspan></text>
+
+  <ellipse cx="1330" cy="355" rx="210" ry="62" class="uc"/>
+  <text x="1330" y="349" class="uc-text"><tspan x="1330">Melihat dan memfilter</tspan><tspan x="1330" dy="25">semua laporan</tspan></text>
+
+  <ellipse cx="1330" cy="545" rx="210" ry="62" class="uc"/>
+  <text x="1330" y="539" class="uc-text"><tspan x="1330">Memverifikasi, menolak,</tspan><tspan x="1330" dy="25">memproses, menyelesaikan</tspan></text>
+
+  <ellipse cx="1330" cy="735" rx="210" ry="62" class="uc"/>
+  <text x="1330" y="729" class="uc-text"><tspan x="1330">Mengelola rencana tindak</tspan><tspan x="1330" dy="25">lanjut dan tanggapan</tspan></text>
+
+  <ellipse cx="1330" cy="925" rx="210" ry="62" class="uc"/>
+  <text x="1330" y="919" class="uc-text"><tspan x="1330">Mengelola kategori</tspan><tspan x="1330" dy="25">(tambah, ubah, hapus)</tspan></text>
+
+  <ellipse cx="1330" cy="1110" rx="210" ry="62" class="uc"/>
+  <text x="1330" y="1104" class="uc-text"><tspan x="1330">Melihat dashboard, rekap</tspan><tspan x="1330" dy="25">dan ekspor CSV</tspan></text>
+</g>
+<text x="290" y="1155" class="note">* Hanya selama status laporan masih Diajukan. Admin dapat mengakses seluruh laporan; pelapor hanya miliknya.</text>
+</svg>

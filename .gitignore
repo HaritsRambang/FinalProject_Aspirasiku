@@ -1,0 +1,74 @@
+# Dependencies
+/vendor/
+/node_modules/
+/auth.json
+
+# Environment and credentials. Keep the example configuration versioned.
+/.env
+/.env.*
+!/.env.example
+
+# Local databases, SQLite sidecars, and generated backups.
+/database/*.sqlite
+/database/*.sqlite-*
+/database/*.sqlite3
+/database/*.sqlite3-*
+/database/*.db
+/database/*.db-*
+/database/aspirasiku_pbkk_fp_2026*
+/database/database.sql
+/database/backup*.sql
+/database/backup*.sql.gz
+/database/backup*.dump
+/database/backup*.bak
+/database/backups/
+/database/dumps/
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+
+# Private uploads, sessions, cache, logs, and generated Laravel files.
+/storage/app/private/*
+!/storage/app/private/.gitignore
+/storage/app/public/*
+!/storage/app/public/.gitignore
+/storage/framework/cache/data/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+/storage/logs/*
+/bootstrap/cache/*.php
+/public/storage
+/public/hot
+/public/build/
+
+# Test and coverage output
+/.phpunit.result.cache
+/.phpunit.cache/
+/coverage/
+/build/
+
+# Local tooling and operating-system files
+/.idea/
+/.vscode/*
+!/.vscode/extensions.json
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+*.log
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+id_rsa*
+id_ed25519*
+/secrets/
+/credentials/

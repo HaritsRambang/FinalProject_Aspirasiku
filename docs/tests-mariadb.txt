@@ -1,0 +1,45 @@
+PHPUnit 11.5.58 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.3.16
+Configuration:       phpunit.mysql.xml
+
+...........................                                       27 / 27 (100%)
+
+Time: 00:04.947, Memory: 52.00 MB
+
+Aspirasiku (Tests\Feature\Aspirasiku)
+ ✔ Public pages and guest redirect
+ ✔ Registration ignores role and hashes password
+ ✔ Duplicate registration and invalid password are rejected
+ ✔ Login invalid and logout
+ ✔ Login is rate limited
+ ✔ User cannot access any admin action
+ ✔ All authenticated pages render for both roles
+ ✔ Complaint with private evidence is persisted atomically
+ ✔ Invalid or inactive category and future date rejected
+ ✔ Executable oversize and excessive uploads rejected
+ ✔ Cross user complaints and evidence are forbidden
+ ✔ Edit and cancel only submitted report
+ ✔ Complete admin lifecycle and final response
+ ✔ Stale repeated transition does not duplicate history
+ ✔ Rejection requires reason and admin cannot cancel
+ ✔ Admin responses are validated and html is escaped
+ ✔ Category crud and protection of used category
+ ✔ Filtered dashboard and reports use same counts
+ ✔ Attachment cleanup and database rollback on write failure
+ ✔ Existing attachments count toward limit
+ ✔ Resolution ratio excludes rejected and cancelled
+
+Attachment Preview (Tests\Feature\AttachmentPreview)
+ ✔ Database image preview survives missing disk and is authorized
+
+Complaint Status (Tests\Unit\ComplaintStatus)
+ ✔ Submitted only allows verification rejection or cancellation
+ ✔ Verified and processing follow lifecycle
+ ✔ Terminal states cannot transition
+ ✔ Every state has readable label
+
+Pacet Report (Tests\Feature\PacetReport)
+ ✔ Required evidence coordinates and private access
+
+OK (27 tests, 220 assertions)

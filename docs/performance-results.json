@@ -1,0 +1,22 @@
+{
+    "records": 1000,
+    "scope": "Local HTTP request, session authentication, SQL and Blade rendering; excludes browser asset loading.",
+    "php": "8.3.16",
+    "database": "10.4.32-MariaDB",
+    "results": {
+        "\/dashboard": {
+            "samples": 20,
+            "p50_ms": 383.35,
+            "p95_ms": 412.42,
+            "target_ms": 2000,
+            "passed": true
+        },
+        "\/complaints": {
+            "samples": 20,
+            "p50_ms": 373.6,
+            "p95_ms": 409.11,
+            "target_ms": 2000,
+            "passed": true
+        }
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "database": "MariaDB \/ InnoDB",
+    "workers": 2,
+    "results": [
+        "committed",
+        "rejected"
+    ],
+    "histories": 2,
+    "status": "verified",
+    "passed": true
+}

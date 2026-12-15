@@ -1,0 +1,82 @@
+PHPUnit 11.5.58 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.3.16
+Configuration:       phpunit.xml
+
+
+   PASS  Tests\Unit\ComplaintStatusTest
+  âœ“ submitted only allows verification rejection or cancellation                                                 0.01s
+  âœ“ verified and processing follow lifecycle
+  âœ“ terminal states cannot transition
+  âœ“ every state has readable label
+
+   PASS  Tests\Feature\AspirasikuTest
+  âœ“ public pages and guest redirect                                                                              0.53s
+  âœ“ registration ignores role and hashes password                                                                0.05s
+  âœ“ duplicate registration and invalid password are rejected                                                     0.02s
+  âœ“ login invalid and logout                                                                                     0.24s
+  âœ“ login is rate limited                                                                                        1.08s
+  âœ“ user cannot access any admin action                                                                          0.05s
+  âœ“ all authenticated pages render for both roles                                                                0.22s
+  âœ“ complaint with private evidence is persisted atomically                                                      0.04s
+  âœ“ invalid or inactive category and future date rejected                                                        0.03s
+  âœ“ executable oversize and excessive uploads rejected                                                           0.05s
+  âœ“ cross user complaints and evidence are forbidden                                                             0.06s
+  âœ“ edit and cancel only submitted report                                                                        0.06s
+  âœ“ complete admin lifecycle and final response                                                                  0.09s
+  âœ“ stale repeated transition does not duplicate history                                                         0.04s
+  âœ“ rejection requires reason and admin cannot cancel                                                            0.03s
+  âœ“ admin responses are validated and html is escaped                                                            0.05s
+  âœ“ category crud and protection of used category                                                                0.04s
+  âœ“ filtered dashboard and reports use same counts                                                               0.11s
+  âœ“ attachment cleanup and database rollback on write failure                                                    0.04s
+  âœ“ existing attachments count toward limit                                                                      0.06s
+  âœ“ resolution ratio excludes rejected and cancelled                                                             0.10s
+
+   PASS  Tests\Feature\AttachmentPreviewTest
+  âœ“ database image preview survives missing disk and is authorized                                               0.09s
+
+   PASS  Tests\Feature\PacetReportTest
+  âœ“ required evidence coordinates and private access                                                             0.07s
+
+  Tests:    27 passed (220 assertions)
+  Duration: 3.43s
+
+Time: 00:03.211, Memory: 52.00 MB
+
+Aspirasiku (Tests\Feature\Aspirasiku)
+ âœ” Public pages and guest redirect
+ âœ” Registration ignores role and hashes password
+ âœ” Duplicate registration and invalid password are rejected
+ âœ” Login invalid and logout
+ âœ” Login is rate limited
+ âœ” User cannot access any admin action
+ âœ” All authenticated pages render for both roles
+ âœ” Complaint with private evidence is persisted atomically
+ âœ” Invalid or inactive category and future date rejected
+ âœ” Executable oversize and excessive uploads rejected
+ âœ” Cross user complaints and evidence are forbidden
+ âœ” Edit and cancel only submitted report
+ âœ” Complete admin lifecycle and final response
+ âœ” Stale repeated transition does not duplicate history
+ âœ” Rejection requires reason and admin cannot cancel
+ âœ” Admin responses are validated and html is escaped
+ âœ” Category crud and protection of used category
+ âœ” Filtered dashboard and reports use same counts
+ âœ” Attachment cleanup and database rollback on write failure
+ âœ” Existing attachments count toward limit
+ âœ” Resolution ratio excludes rejected and cancelled
+
+Attachment Preview (Tests\Feature\AttachmentPreview)
+ âœ” Database image preview survives missing disk and is authorized
+
+Complaint Status (Tests\Unit\ComplaintStatus)
+ âœ” Submitted only allows verification rejection or cancellation
+ âœ” Verified and processing follow lifecycle
+ âœ” Terminal states cannot transition
+ âœ” Every state has readable label
+
+Pacet Report (Tests\Feature\PacetReport)
+ âœ” Required evidence coordinates and private access
+
+OK (27 tests, 220 assertions)

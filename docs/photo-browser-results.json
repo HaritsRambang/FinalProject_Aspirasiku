@@ -1,0 +1,26 @@
+{
+  "checks": [
+    {
+      "name": "01-landing",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "name": "foto-pelapor",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "name": "foto-admin",
+      "width": 1440,
+      "overflow": false
+    }
+  ],
+  "browserErrors": [],
+  "flows": [
+    "pelapor inline photo loaded",
+    "admin inline photo loaded",
+    "full size image opened for both roles",
+    "logout"
+  ]
+}

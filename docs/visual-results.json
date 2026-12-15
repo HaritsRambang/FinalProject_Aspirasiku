@@ -1,0 +1,31 @@
+{
+  "url": "http://127.0.0.1:8088",
+  "checkedAt": "2026-12-13T14:06:09.562Z",
+  "checks": [
+    {
+      "name": "01-landing",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "name": "02-dashboard-admin",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "name": "03-dashboard-mobile",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "name": "12-dashboard-final",
+      "width": 1440,
+      "overflow": false
+    }
+  ],
+  "browserErrors": [],
+  "flows": [
+    "desktop/mobile rendering",
+    "mobile sidebar"
+  ]
+}

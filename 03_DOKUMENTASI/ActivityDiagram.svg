@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="2540" viewBox="0 0 1800 2540" role="img" aria-labelledby="title desc">
+<title id="title">Activity diagram alur laporan Aspirasiku</title>
+<desc id="desc">Alur pelaporan dari login dan validasi sampai verifikasi, tindak lanjut, penolakan atau penyelesaian oleh admin.</desc>
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#65776b"/></marker>
+  <style>
+    text{font-family:Inter,Segoe UI,Arial,sans-serif;fill:#173c2c}
+    .title{font-size:34px;font-weight:700}
+    .subtitle{font-size:18px;fill:#52675b}
+    .lane{fill:#fbfdfb;stroke:#c8d8cd;stroke-width:2}
+    .lanehead{fill:#e9f3ec}
+    .lane-title{font-size:23px;font-weight:700;text-anchor:middle}
+    .node{fill:#fff;stroke:#207b54;stroke-width:2.5}
+    .node-text{font-size:19px;font-weight:600;text-anchor:middle}
+    .decision{fill:#fff8e8;stroke:#bb8a22;stroke-width:2.5}
+    .decision-text{font-size:17px;font-weight:700;text-anchor:middle}
+    .flow{fill:none;stroke:#65776b;stroke-width:3;marker-end:url(#arrow)}
+    .flow-label{font-size:16px;font-weight:700;fill:#53685b}
+    .note{fill:#f3f5f3;stroke:#94a398;stroke-width:2;stroke-dasharray:8 6}
+    .note-text{font-size:17px;fill:#43584a;text-anchor:middle}
+    .end{fill:#207b54;stroke:#175b40;stroke-width:3}
+  </style>
+</defs>
+<rect width="1800" height="2080" fill="#fff"/>
+<text x="70" y="58" class="title">Activity Diagram — Siklus Laporan</text>
+<text x="70" y="88" class="subtitle">Validasi server, transisi status, dan tindak lanjut sesuai alur aplikasi</text>
+
+<!-- Swimlanes -->
+<rect x="40" y="120" width="560" height="2380" rx="18" class="lane"/>
+<rect x="620" y="120" width="560" height="2380" rx="18" class="lane"/>
+<rect x="1200" y="120" width="560" height="2380" rx="18" class="lane"/>
+<rect x="40" y="120" width="560" height="74" rx="18" class="lanehead"/>
+<rect x="620" y="120" width="560" height="74" rx="18" class="lanehead"/>
+<rect x="1200" y="120" width="560" height="74" rx="18" class="lanehead"/>
+<text x="320" y="166" class="lane-title">Pelapor</text>
+<text x="900" y="166" class="lane-title">Sistem Aspirasiku</text>
+<text x="1480" y="166" class="lane-title">Admin</text>
+
+<!-- Flow lines behind nodes -->
+<g class="flow">
+  <path d="M320 260V310"/>
+  <path d="M320 260V310"/>
+  <path d="M470 365H720"/>
+  <path d="M900 420V440H320V465"/>
+  <path d="M470 540H720"/>
+  <path d="M900 590V625"/>
+  <path d="M800 700H550V650H320V615"/>
+  <path d="M900 775V800"/>
+  <path d="M1080 850H1260V945H1320"/>
+  <path d="M1500 1000V980"/>
+  <path d="M1380 1050H1160V1225H1080"/>
+  <path d="M1500 1120V1160"/>
+  <path d="M1500 1260V1340"/>
+  <path d="M1320 1425H1160V1585H1080"/>
+  <path d="M1080 1585H1200V1745H1320"/>
+  <path d="M1500 1810V1850"/>
+  <path d="M1620 1920H1720V1745H1680"/>
+  <path d="M1500 1990V2040"/>
+  <path d="M1320 2090H1160V2235H1080"/>
+  <path d="M900 2290V2325"/>
+  <path d="M900 1225V1250"/>
+</g>
+<!-- Branch labels -->
+<text x="1020" y="760" class="flow-label">Valid</text>
+<text x="565" y="680" class="flow-label">Tidak valid: perbaiki</text>
+<text x="1120" y="1140" class="flow-label">Ditolak</text>
+<text x="1515" y="1150" class="flow-label">Disetujui</text>
+<text x="1635" y="1880" class="flow-label">Belum selesai</text>
+<text x="1515" y="2025" class="flow-label">Selesai</text>
+
+<!-- Nodes -->
+<circle cx="320" cy="240" r="17" class="end"/>
+<rect x="170" y="310" width="300" height="110" rx="18" class="node"/>
+<text x="320" y="352" class="node-text"><tspan x="320">Daftar atau masuk</tspan><tspan x="320" dy="27">ke aplikasi</tspan></text>
+<rect x="170" y="465" width="300" height="150" rx="18" class="node"/>
+<text x="320" y="505" class="node-text"><tspan x="320">Isi laporan, kategori,</tspan><tspan x="320" dy="27">lokasi/koordinat dan</tspan><tspan x="320" dy="27">1–3 foto JPG/PNG</tspan></text>
+
+<rect x="720" y="310" width="360" height="110" rx="18" class="node"/>
+<text x="900" y="352" class="node-text"><tspan x="900">Autentikasi dan</tspan><tspan x="900" dy="27">periksa hak akses</tspan></text>
+<rect x="720" y="465" width="360" height="125" rx="18" class="node"/>
+<text x="900" y="505" class="node-text"><tspan x="900">Validasi isi, kategori aktif,</tspan><tspan x="900" dy="27">koordinat dan berkas</tspan></text>
+<polygon points="900,625 1000,700 900,775 800,700" class="decision"/>
+<text x="900" y="694" class="decision-text"><tspan x="900">Valid?</tspan></text>
+<rect x="720" y="800" width="360" height="100" rx="18" class="node"/>
+<text x="900" y="840" class="node-text"><tspan x="900">Buat tiket dan simpan laporan</tspan><tspan x="900" dy="27">beserta riwayat Diajukan</tspan></text>
+<rect x="720" y="1170" width="360" height="110" rx="18" class="node"/>
+<text x="900" y="1212" class="node-text"><tspan x="900">Simpan alasan penolakan</tspan><tspan x="900" dy="27">dan riwayat status</tspan></text>
+<circle cx="900" cy="1320" r="17" class="end"/>
+<rect x="720" y="1530" width="360" height="110" rx="18" class="node"/>
+<text x="900" y="1572" class="node-text"><tspan x="900">Simpan status, rencana</tspan><tspan x="900" dy="27">dan riwayat secara atomik</tspan></text>
+<rect x="1320" y="890" width="360" height="110" rx="18" class="node"/>
+<text x="1500" y="932" class="node-text"><tspan x="1500">Tinjau laporan</tspan><tspan x="1500" dy="27">dan bukti</tspan></text>
+<polygon points="1500,980 1620,1050 1500,1120 1380,1050" class="decision"/>
+<text x="1500" y="1044" class="decision-text"><tspan x="1500">Dapat diterima?</tspan></text>
+<rect x="1320" y="1160" width="360" height="100" rx="18" class="node"/>
+<text x="1500" y="1202" class="node-text"><tspan x="1500">Ubah status menjadi</tspan><tspan x="1500" dy="27">Terverifikasi</tspan></text>
+<rect x="1320" y="1340" width="360" height="170" rx="18" class="node"/>
+<text x="1500" y="1382" class="node-text"><tspan x="1500">Mulai Diproses pada aksi</tspan><tspan x="1500" dy="27">terpisah; isi PIC, tindakan</tspan><tspan x="1500" dy="27">dan target tanggal</tspan></text>
+<rect x="1320" y="1680" width="360" height="130" rx="18" class="node"/>
+<text x="1500" y="1722" class="node-text"><tspan x="1500">Tindak lanjuti; perbarui</tspan><tspan x="1500" dy="27">rencana dan/atau kirim</tspan><tspan x="1500" dy="27">tanggapan perkembangan</tspan></text>
+<polygon points="1500,1850 1620,1920 1500,1990 1380,1920" class="decision"/>
+<text x="1500" y="1914" class="decision-text"><tspan x="1500">Sudah selesai?</tspan></text>
+<rect x="1320" y="2040" width="360" height="100" rx="18" class="node"/>
+<text x="1500" y="2082" class="node-text"><tspan x="1500">Isi tanggapan akhir</tspan><tspan x="1500" dy="27">untuk pelapor</tspan></text>
+<rect x="720" y="2180" width="360" height="110" rx="18" class="node"/>
+<text x="900" y="2222" class="node-text"><tspan x="900">Simpan tanggapan akhir,</tspan><tspan x="900" dy="27">status Selesai dan riwayat</tspan></text>
+<circle cx="900" cy="2325" r="17" class="end"/>
+
+<!-- Notes -->
+<rect x="75" y="820" width="490" height="150" rx="14" class="note"/>
+<text x="320" y="866" class="note-text"><tspan x="320">Selama status masih Diajukan,</tspan><tspan x="320" dy="27">pelapor dapat mengedit atau</tspan><tspan x="320" dy="27">membatalkan laporan.</tspan></text>
+<rect x="75" y="1030" width="490" height="130" rx="14" class="note"/>
+<text x="320" y="1072" class="note-text"><tspan x="320">Penolakan wajib disertai alasan.</tspan><tspan x="320" dy="27">Foto bersifat privat dan hanya</tspan><tspan x="320" dy="27">dapat dibuka oleh pihak berhak.</tspan></text>
+<text x="70" y="2470" class="subtitle">Status sah: Diajukan → Terverifikasi → Diproses → Selesai; Diajukan juga dapat berakhir Ditolak atau Dibatalkan.</text>
+</svg>

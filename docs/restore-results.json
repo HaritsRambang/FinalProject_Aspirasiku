@@ -1,0 +1,37 @@
+{
+    "target": "aspirasiku_pbkk_fp_restore_2026",
+    "tables": {
+        "users": {
+            "source": 6,
+            "restored": 6,
+            "equal": true
+        },
+        "categories": {
+            "source": 7,
+            "restored": 7,
+            "equal": true
+        },
+        "complaints": {
+            "source": 38,
+            "restored": 38,
+            "equal": true
+        },
+        "attachments": {
+            "source": 0,
+            "restored": 0,
+            "equal": true
+        },
+        "responses": {
+            "source": 23,
+            "restored": 23,
+            "equal": true
+        },
+        "status_histories": {
+            "source": 110,
+            "restored": 110,
+            "equal": true
+        }
+    },
+    "passed": true,
+    "attachment_files": "Current demo has no physical attachments; private-file round trip is covered by feature tests."
+}
