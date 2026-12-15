@@ -461,38 +461,3 @@ tests/                    Feature test dan unit test
 
 Aspirasiku saat ini dibuat untuk pembelajaran dan demo, bukan sistem layanan publik yang siap produksi. Sebelum digunakan sungguhan, lakukan peninjauan keamanan dan privasi, tetapkan kebijakan retensi data, siapkan backup/restore, gunakan HTTPS, atur `APP_DEBUG=false`, kredensial unik, akun admin terbatas, serta batas upload pada PHP dan web server. Pastikan atribusi dan kebijakan penggunaan tile OpenStreetMap dipatuhi.
 
-## Checklist pengumpulan Final Project
-
-- [x] Source code Laravel, migration, seeder, test, dan README instalasi.
-- [x] SQL schema-only tanpa data pengguna/laporan/lampiran.
-- [x] ERD, use case, activity diagram, dan capture UI desktop/mobile.
-- [x] Test otomatis SQLite dan MariaDB: masing-masing 27 test, 220 assertion.
-- [ ] Laporan final PDF Bab I–VI: perlu disusun tim dari implementasi dan hasil uji final.
-- [ ] Video demo 5–10 menit dan presentasi/demo langsung: perlu direkam/dipersiapkan tim.
-- [ ] Periksa form pengumpulan dan monitoring dosen; unggah seluruh artefak yang diminta.
-
-Infografik meminta source, database, dokumentasi, laporan, video demo, dan presentasi langsung. URL hosting publik tidak disebut sebagai artefak wajib pada infografik; deploy hanya jika form/dosen meminta tautan aplikasi.
-
-## Panduan Git: yang perlu dan tidak perlu di-commit
-
-`.gitignore` proyek mengabaikan dependency (`vendor`), `.env` dan credential, database/runtime lokal, backup, file upload privat, cache/session/log, output build, hasil coverage, dan file editor/OS. Contoh konfigurasi `.env.example` tetap diikutkan. File screenshot dokumentasi **sengaja tidak di-ignore** agar capture UI dapat ikut ke repo.
-
-| Commit | Jangan commit |
-| --- | --- |
-| Source `app/`, `routes/`, `resources/`, `public/`, migration, tests | `.env`, key, password, token, credential |
-| `composer.json`, `composer.lock`, `.env.example` | `vendor/`, `node_modules/`, cache/session/log |
-| `docs/screenshots/` dan hasil uji yang sudah ditinjau | Database lokal, file upload warga, dump/backup data nyata |
-| `02_DATABASE/database.sql` (schema-only, tanpa record) | `database/database.sql` lokal, file `.sqlite`/`.db`, backup SQL, dump data, upload privat |
-
-Sebelum push, verifikasi daftar perubahan:
-
-```powershell
-git status --short
-git check-ignore -v .env database\aspirasiku_pbkk_fp_2026 storage\app\private\evidence\contoh.png
-```
-
-Snapshot `database/database.sql` lokal sengaja di-ignore, meskipun berisi data demonstrasi sintetis. Jangan gunakan `git add -f` untuk memaksakannya ke repo publik; gunakan `02_DATABASE/database.sql` yang hanya memuat definisi schema.
-
-## Lisensi dan atribusi
-
-Periksa lisensi serta atribusi dependency sebelum distribusi. Peta menggunakan data/tile OpenStreetMap; tampilkan atribusi OpenStreetMap kepada kontributor. Aspirasiku tidak berafiliasi dengan Pemerintah Desa Pacet dan tidak menggunakan logo resmi pemerintah.
