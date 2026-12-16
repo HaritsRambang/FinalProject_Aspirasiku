@@ -465,9 +465,9 @@ Aspirasiku saat ini dibuat untuk pembelajaran dan demo, bukan sistem layanan pub
 
 Repository menyediakan `render.yaml` dan Dockerfile untuk demo Laravel 12 di Render Free. Render akan tidur setelah tidak menerima traffic, sehingga request pertama bisa lambat. TiDB Cloud Starter dipakai sebagai database MySQL-compatible eksternal; kuota gratisnya terbatas dan dapat berubah. Ini untuk demo tugas dengan data sintetis saja, bukan layanan produksi atau penyimpanan laporan warga nyata.
 
-1. Buat akun Render dan TiDB Cloud Starter. Buat cluster MySQL-compatible di TiDB, lalu siapkan database kosong.
+1. Buat akun Render dan TiDB Cloud Starter. Buat cluster MySQL-compatible di TiDB, lalu buat schema kosong, misalnya dengan `CREATE DATABASE aspirasiku;` di SQL Editor TiDB.
 2. Dari Render, pilih **New > Blueprint** dan sambungkan repository `HaritsRambang/FinalProject_Aspirasiku`. Render membaca `render.yaml`; buat service dari blueprint tersebut.
-3. Isi variabel rahasia yang diminta Render dengan nilai dari TiDB: `APP_KEY`, `DB_HOST`, `DB_DATABASE`, `DB_USERNAME`, dan `DB_PASSWORD`. Buat `APP_KEY` lokal melalui `php artisan key:generate --show`; jangan commit atau kirim nilainya ke chat. Pastikan endpoint TiDB memakai TLS. Blueprint mengarahkan PDO ke CA bundle sistem di container.
+3. Isi variabel rahasia yang diminta Render dengan nilai dari TiDB: `APP_KEY`, `DB_HOST`, `DB_DATABASE`, `DB_USERNAME`, dan `DB_PASSWORD`. Buat `APP_KEY` lokal dengan PHP CLI menggunakan `php -r "echo 'base64:'.base64_encode(random_bytes(32)).PHP_EOL;"`; salin hasilnya langsung ke Render dan jangan commit atau kirim nilainya ke chat. Pastikan endpoint TiDB memakai TLS. Blueprint mengarahkan PDO ke CA bundle sistem di container.
 4. Pada TiDB, izinkan koneksi hanya dari rentang outbound IP region Render yang dipilih, bukan membuka akses ke semua alamat jika dapat dihindari. TiDB Starter menggunakan port `4000`; username koneksi dapat mengandung prefix cluster sesuai petunjuk di dashboard TiDB.
 5. Setelah deploy berhasil dan migration selesai, registrasikan akun melalui aplikasi. Untuk menjadikan akun tersebut admin, jalankan query berikut sekali di SQL editor TiDB dengan email akunmu sendiri:
 
