@@ -461,3 +461,20 @@ tests/                    Feature test dan unit test
 
 Aspirasiku saat ini dibuat untuk pembelajaran dan demo, bukan sistem layanan publik yang siap produksi. Sebelum digunakan sungguhan, lakukan peninjauan keamanan dan privasi, tetapkan kebijakan retensi data, siapkan backup/restore, gunakan HTTPS, atur `APP_DEBUG=false`, kredensial unik, akun admin terbatas, serta batas upload pada PHP dan web server. Pastikan atribusi dan kebijakan penggunaan tile OpenStreetMap dipatuhi.
 
+### Demo gratis di Render
+
+Repository menyediakan `render.yaml` dan Dockerfile untuk demo Laravel 12 di Render Free. Render akan tidur setelah tidak menerima traffic, sehingga request pertama bisa lambat. TiDB Cloud Starter dipakai sebagai database MySQL-compatible eksternal; kuota gratisnya terbatas dan dapat berubah. Ini untuk demo tugas dengan data sintetis saja, bukan layanan produksi atau penyimpanan laporan warga nyata.
+
+1. Buat akun Render dan TiDB Cloud Starter. Buat cluster MySQL-compatible di TiDB, lalu siapkan database kosong.
+2. Dari Render, pilih **New > Blueprint** dan sambungkan repository `HaritsRambang/FinalProject_Aspirasiku`. Render membaca `render.yaml`; buat service dari blueprint tersebut.
+3. Isi variabel rahasia yang diminta Render dengan nilai dari TiDB: `APP_KEY`, `DB_HOST`, `DB_DATABASE`, `DB_USERNAME`, dan `DB_PASSWORD`. Buat `APP_KEY` lokal melalui `php artisan key:generate --show`; jangan commit atau kirim nilainya ke chat. Pastikan endpoint TiDB memakai TLS. Blueprint mengarahkan PDO ke CA bundle sistem di container.
+4. Pada TiDB, izinkan koneksi hanya dari rentang outbound IP region Render yang dipilih, bukan membuka akses ke semua alamat jika dapat dihindari. TiDB Starter menggunakan port `4000`; username koneksi dapat mengandung prefix cluster sesuai petunjuk di dashboard TiDB.
+5. Setelah deploy berhasil dan migration selesai, registrasikan akun melalui aplikasi. Untuk menjadikan akun tersebut admin, jalankan query berikut sekali di SQL editor TiDB dengan email akunmu sendiri:
+
+   ```sql
+   UPDATE users SET role = 'admin' WHERE email = 'EMAIL_AKUNMU' AND role = 'user';
+   ```
+
+6. Tambahkan kategori melalui aplikasi admin sebelum menguji pengiriman laporan. Uji pendaftaran/login, buat kategori, kirim laporan sintetis dengan gambar, preview/unduh bukti, dan alur status. Lampiran baru juga disimpan di database sehingga tetap terbaca setelah container Render tidur atau redeploy.
+
+Jangan jalankan `migrate --seed` atau demo seeder di production. Entrypoint Render menjalankan `php artisan migrate --force` saat container mulai, tanpa membuat akun demo. Database tetap memerlukan backup terpisah; free tier bukan jaminan retensi maupun availability. Jangan lanjutkan bila konfigurasi TiDB tidak menyediakan TLS atau bila data yang dimasukkan bersifat pribadi/nyata.
